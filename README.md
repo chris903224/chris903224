@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://chris-portfoliowebapp.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://chriss-resume.vercel.app/"><img src="https://img.shields.io/badge/Resume-View-0F172A?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
+  <a href="https://chris-resume-vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chrisss-resume.vercel.app/"><img src="https://img.shields.io/badge/Resume-View-0F172A?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
   <a href="mailto:christianvillanuevac9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
