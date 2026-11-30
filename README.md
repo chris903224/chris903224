@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://chrisss-portfolio.vercel.app">
-    <img width="880" src="assets/portfolio.png" alt="Preview of Christian Villanueva's portfolio website" />
+    <img width="880" src="portfolio.png" alt="Preview of Christian Villanueva's portfolio website" />
   </a>
 </p>
 
