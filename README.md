@@ -30,12 +30,12 @@
 
 <p align="center">
   <a href="https://chrisss-portfolio.vercel.app">
-    <img width="880" src="https://image.thum.io/get/width/1400/crop/860/https://chrisss-portfolio.vercel.app/" alt="Live preview of Christian Villanueva's portfolio website" />
+    <img width="880" src="assets/portfolio.png" alt="Preview of Christian Villanueva's portfolio website" />
   </a>
 </p>
 
 <p align="center">
-  <sub>↑ Live preview of my portfolio — click to open</sub>
+  <sub>↑ Preview of my portfolio — click to open the live site</sub>
 </p>
 
 <br />
@@ -116,7 +116,7 @@
 <!-- Project 1 (IMAGE 2) -->
 <p align="center">
   <a href="https://github.com/chris903224/Merchandise-System">
-    <img width="720" src="https://opengraph.githubassets.com/1/chris903224/Merchandise-System" alt="SJC Merchandise — repository preview" />
+    <img width="720" src="assets/sjc-merchandise.png" alt="SJC Merchandise — application screenshot" />
   </a>
 </p>
 
@@ -149,7 +149,7 @@
 <!-- Project 2 (IMAGE 3) -->
 <p align="center">
   <a href="https://github.com/chris903224/CampusCommerce-System">
-    <img width="720" src="https://opengraph.githubassets.com/1/chris903224/CampusCommerce-System" alt="CampusCommerce — repository preview" />
+    <img width="720" src="assets/campuscommerce.png" alt="CampusCommerce — application screenshot" />
   </a>
 </p>
 
