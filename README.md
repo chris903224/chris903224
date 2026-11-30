@@ -149,7 +149,7 @@
 <!-- Project 2 (IMAGE 3) -->
 <p align="center">
   <a href="https://github.com/chris903224/CampusCommerce-System">
-    <img width="720" src="assets/campuscommerce.png" alt="CampusCommerce — application screenshot" />
+    <img width="720" src="assets/portfolio2.png" alt="CampusCommerce — application screenshot" />
   </a>
 </p>
 
