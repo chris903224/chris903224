@@ -1,92 +1,277 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
-  <title id="t">Christian Villanueva, Full-Stack Web Developer</title>
-  <desc id="d">const goal = "software engineer";</desc>
+<!-- CHRISTIAN VILLANUEVA | GitHub Profile README -->
 
-  <defs>
-    <radialGradient id="glow" cx="22%" cy="0%" r="75%">
-      <stop offset="0" stop-color="#fff" stop-opacity="0.09"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#fff" stop-opacity="0.45"/>
-      <stop offset="0.3" stop-color="#fff" stop-opacity="0.10"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0.05"/>
-    </linearGradient>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 
-  <style>
-    .sans  { font-family: Inter, 'Segoe UI', -apple-system, 'Helvetica Neue', Roboto, Arial, sans-serif; }
-    .mono  { font-family: ui-monospace, 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace; }
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C33,100:1E293B&height=230&section=header&text=Christian%20Villanueva&fontFamily=Georgia&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%C2%B7%20Full-Stack%20Developer&descSize=16&descColor=94A3B8&descAlignY=58&animation=fadeIn" alt="Christian Villanueva — Aspiring Software Engineer and Full-Stack Developer" />
+</p>
 
-    /* Same entrance as the portfolio hero: fade up, staggered, one authored moment.
-       fill-mode is `backwards`, so if a viewer ignores animations everything is simply visible. */
-    .in  { animation: up 900ms cubic-bezier(0.23, 1, 0.32, 1) backwards; }
-    .d0 { animation-delay: 120ms; } .d1 { animation-delay: 200ms; } .d2 { animation-delay: 280ms; }
-    .d3 { animation-delay: 360ms; } .d4 { animation-delay: 440ms; }
-    .d5 { animation-delay: 560ms; } .d6 { animation-delay: 660ms; } .d7 { animation-delay: 760ms; }
-    @keyframes up { from { opacity: 0; transform: translate(0, 14px); } }
+<p align="center">
+  <sub><b>BSIT Student</b> &nbsp;·&nbsp; PHINMA Saint Jude College Manila &nbsp;·&nbsp; Building practical software, one project at a time</sub>
+</p>
 
-    /* the two cards behind the window fan out, like the About code window */
-    .u1 { animation: fan1 1100ms cubic-bezier(0.23, 1, 0.32, 1) 300ms backwards; }
-    .u2 { animation: fan2 1100ms cubic-bezier(0.23, 1, 0.32, 1) 300ms backwards; }
-    @keyframes fan1 { from { opacity: 0; transform: translate(-24px, 24px); } }
-    @keyframes fan2 { from { opacity: 0; transform: translate(-48px, 48px); } }
+<p align="center">
+  <a href="https://chris-portfoliowebapp.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chriss-resume.vercel.app/"><img src="https://img.shields.io/badge/Resume-View-0F172A?style=for-the-badge&logo=readme&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:christianvillanuevac9@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-    .caret { animation: blink 1.1s steps(1) infinite; }
-    @keyframes blink { 50% { opacity: 0; } }
+<p align="center">
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#stack">Stack</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#experience">Experience</a> &nbsp;·&nbsp;
+  <a href="#growth">Growth</a> &nbsp;·&nbsp;
+  <a href="#activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#contact">Contact</a>
+</p>
 
-    @media (prefers-reduced-motion: reduce) {
-      .in, .u1, .u2, .caret { animation: none; }
-    }
-  </style>
+<!-- ═══════════════════════════ PORTFOLIO PREVIEW (IMAGE 1) ═══════════════════════════ -->
 
-  <!-- card -->
-  <rect x="0.5" y="0.5" width="899" height="339" rx="20" fill="#09090b"/>
-  <rect x="0.5" y="0.5" width="899" height="339" rx="20" fill="url(#glow)"/>
-  <rect x="60" y="0.5" width="780" height="1" fill="url(#edge)"/>
-  <rect x="0.5" y="0.5" width="899" height="339" rx="20" fill="none" stroke="url(#rim)"/>
+<p align="center">
+  <a href="https://chris-portfoliowebapp.vercel.app">
+    <img width="880" src="https://image.thum.io/get/width/1400/crop/860/https://chris-portfoliowebapp.vercel.app/" alt="Live preview of Christian Villanueva's portfolio website" />
+  </a>
+</p>
 
-  <!-- type -->
-  <text class="sans in d0" x="56" y="74" font-size="22" font-weight="500" fill="#d4d4d8">Hello, I’m</text>
-  <text class="sans in d1" x="56" y="140" font-size="68" font-weight="800" letter-spacing="-2.5" fill="#fafafa">Christian</text>
-  <text class="sans in d2" x="56" y="206" font-size="68" font-weight="800" letter-spacing="-2.5" fill="#d4d4d8">Villanueva</text>
-  <text class="sans in d3" x="56" y="252" font-size="26" font-weight="600" fill="#f4f4f5">Full-Stack Web Developer</text>
-  <text class="mono in d4" x="56" y="298" font-size="21" fill="#a1a1aa"><tspan fill="#ffffff">const</tspan> goal <tspan fill="#71717a">=</tspan> <tspan fill="#d4d4d8">"software engineer"</tspan>;<tspan class="caret" fill="#ffffff">▍</tspan></text>
+<p align="center">
+  <sub>↑ Live preview of my portfolio — click to open</sub>
+</p>
 
-  <!-- stack window: two cards behind, three layers inside -->
-  <g aria-hidden="true">
-    <rect class="u2" x="568" y="70"  width="270" height="170" rx="16" fill="#fff" fill-opacity="0.03" stroke="#fff" stroke-opacity="0.07"/>
-    <rect class="u1" x="544" y="94"  width="270" height="170" rx="16" fill="#fff" fill-opacity="0.05" stroke="#fff" stroke-opacity="0.12"/>
+<br />
 
-    <g class="in d5">
-      <rect x="520" y="118" width="270" height="170" rx="16" fill="#09090b" stroke="#fff" stroke-opacity="0.28"/>
-      <path d="M520 150 V134 a16 16 0 0 1 16 -16 H774 a16 16 0 0 1 16 16 V150 Z" fill="#fff" fill-opacity="0.08"/>
-      <line x1="520" y1="150" x2="790" y2="150" stroke="#fff" stroke-opacity="0.15"/>
-      <circle cx="538" cy="134" r="4.5" fill="#3f3f46"/>
-      <circle cx="553" cy="134" r="4.5" fill="#71717a"/>
-      <circle cx="568" cy="134" r="4.5" fill="#a1a1aa"/>
-      <text class="mono" x="655" y="138" font-size="11" letter-spacing="0.5" text-anchor="middle" fill="#d4d4d8">layers</text>
-    </g>
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 
-    <g class="in d5">
-      <rect x="536" y="164" width="238" height="32" rx="10" fill="#fff" fill-opacity="0.06" stroke="#fff" stroke-opacity="0.10"/>
-      <circle cx="554" cy="180" r="5" fill="#61dafb"/>
-      <text class="mono" x="570" y="185" font-size="15" font-weight="700" fill="#fafafa">React</text>
-    </g>
-    <g class="in d6">
-      <rect x="536" y="205" width="238" height="32" rx="10" fill="#fff" fill-opacity="0.06" stroke="#fff" stroke-opacity="0.10"/>
-      <circle cx="554" cy="221" r="5" fill="#6db33f"/>
-      <text class="mono" x="570" y="226" font-size="15" font-weight="700" fill="#fafafa">Spring Boot</text>
-    </g>
-    <g class="in d7">
-      <rect x="536" y="246" width="238" height="32" rx="10" fill="#fff" fill-opacity="0.06" stroke="#fff" stroke-opacity="0.10"/>
-      <circle cx="554" cy="262" r="5" fill="#3178c6"/>
-      <text class="mono" x="570" y="267" font-size="15" font-weight="700" fill="#fafafa">TypeScript</text>
-    </g>
-  </g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2YTM0ZmI1MS0xMWY2LTRhYjktOGM5OS01OTJmOTE2NmIwNjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJn+cpPQZP/LBUzUM+CLXh0AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4MDlkYTFiNi04YjQyLTQ1NDgtYmE2Ni0xYjIyYTVjZTA4MDdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoPCqVZHfpRNRG8b4CfxEdCQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg/cby8h7sbM0FSv8j4R8XU+JnuRUrOKNF2c1IiTLm7+WkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaOdTYISfQEROs9BTIq0YyuMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIEJBwMEcM8TW+PGYpysvyoifKGxOWt1i568/4AY//8c+ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRXJZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZhMzRmYjUxLTExZjYtNGFiOS04Yzk5LTU5MmY5MTY2YjA2NC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJhZTBkMDA1LTkyMjYtNGRjYy1iYzg3LTcxNWI5MjkyMzU1ZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD9xvLyHuxszQVK/yPhHxdT4me5FSs4o0XZzUiJMubv5aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg2SU5yBfoi//BLJ67Nj7bgCPs5DngDQIsHZB5iE3rDWSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggHFFZZm/CCSmdNOAi+s/OZ+lTC6ZLzXdlgZye0eUJJzh0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGmwqwYilCBJdou2gNBzii5/wUirbTKoVfCtqy8fDpLUksTCbBTYHIYNcggGwgvXyBoz1GeHo18Nyapxtn/d/+Y=</c2pa:manifest></metadata></svg>
+<h2 align="center" id="about">About</h2>
+
+<p align="center">
+  I'm a second-year <b>BS Information Technology</b> student working toward becoming a<br />
+  <b>Software Engineer</b> and <b>Full-Stack Developer</b>.
+</p>
+
+I enjoy turning problems into practical software. My experience so far comes from academic and personal projects: web interfaces, backend features, database integration, authentication, and e-commerce workflows. I care about understanding **how the parts of a system fit together**, not just making the interface look good.
+
+<table align="center">
+  <tr>
+    <td><b>Focus</b></td>
+    <td>Full-stack web development and system design</td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>React · TypeScript · JavaScript · HTML · CSS</td>
+  </tr>
+  <tr>
+    <td><b>Backend & Data</b></td>
+    <td>Node.js · Spring Boot · Supabase · PostgreSQL</td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td>Git · GitHub · Vite · Vercel</td>
+  </tr>
+  <tr>
+    <td><b>Certification</b></td>
+    <td>TESDA Collaborative Robot Programming NC III</td>
+  </tr>
+</table>
+
+<br />
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+
+<h2 align="center" id="stack">Stack</h2>
+
+<p align="center"><sub><b>FRONTEND</b></sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite&perline=6" alt="Frontend technologies: HTML, CSS, JavaScript, TypeScript, React, Vite" />
+</p>
+
+<p align="center"><sub><b>BACKEND &amp; DATA</b></sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,java,spring,postgres,supabase&perline=5" alt="Backend and data technologies: Node.js, Java, Spring, PostgreSQL, Supabase" />
+</p>
+
+<p align="center"><sub><b>TOOLS</b></sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,vscode&perline=4" alt="Tools: Git, GitHub, Vercel, VS Code" />
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+
+<h2 align="center" id="projects">Featured Projects</h2>
+
+<!-- Project 1 (IMAGE 2) -->
+<p align="center">
+  <a href="https://github.com/chris903224/Merchandise-System">
+    <img width="720" src="https://opengraph.githubassets.com/1/chris903224/Merchandise-System" alt="SJC Merchandise — repository preview" />
+  </a>
+</p>
+
+<h3 align="center">SJC Merchandise</h3>
+<p align="center"><sub>E-COMMERCE WEB APPLICATION</sub></p>
+
+<p align="center">
+  A student-centered e-commerce project built around campus merchandise purchasing workflows.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/PayMongo-0F172A?style=flat-square&logo=stripe&logoColor=white" alt="PayMongo" />
+</p>
+
+<table align="center">
+  <tr><td>▸ Product browsing, cart management, orders, and checkout workflows</td></tr>
+  <tr><td>▸ Supabase integration for database operations and authentication</td></tr>
+  <tr><td>▸ PayMongo integration for online payment processing</td></tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/chris903224/Merchandise-System"><img src="https://img.shields.io/badge/View%20Repository-6366F1?style=flat-square&logo=github&logoColor=white" alt="View Merchandise-System repository" /></a>
+</p>
+
+<br />
+
+<!-- Project 2 (IMAGE 3) -->
+<p align="center">
+  <a href="https://github.com/chris903224/CampusCommerce-System">
+    <img width="720" src="https://opengraph.githubassets.com/1/chris903224/CampusCommerce-System" alt="CampusCommerce — repository preview" />
+  </a>
+</p>
+
+<h3 align="center">CampusCommerce</h3>
+<p align="center"><sub>E-COMMERCE SYSTEM · SPRING BACKEND</sub></p>
+
+<p align="center">
+  An academic e-commerce system exploring frontend-to-backend workflows and server-side application structure.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-0F172A?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-0F172A?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+</p>
+
+<table align="center">
+  <tr><td>▸ Modules for product, cart, order, authentication, and payment-related functionality</td></tr>
+  <tr><td>▸ Focus on how controllers, services, and repositories support application workflows</td></tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/chris903224/CampusCommerce-System"><img src="https://img.shields.io/badge/View%20Repository-6366F1?style=flat-square&logo=github&logoColor=white" alt="View CampusCommerce-System repository" /></a>
+</p>
+
+<br />
+
+<!-- Project 3 (compact) -->
+<h3 align="center">Generated Control Number</h3>
+<p align="center"><sub>LIVE WEB UTILITY</sub></p>
+
+<p align="center">
+  A web-based utility that generates unique control numbers for practical use,<br />
+  with a clean interface and reliable generation logic.
+</p>
+
+<p align="center">
+  <a href="https://github.com/chris903224"><img src="https://img.shields.io/badge/View%20Repository-6366F1?style=flat-square&logo=github&logoColor=white" alt="View Generated-Control-Number repository" /></a>
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
+
+<h2 align="center" id="experience">Experience &amp; Involvement</h2>
+
+<table align="center">
+  <tr>
+    <td><b>Academic Software Projects</b></td>
+    <td>Built and contributed to web application projects throughout my IT learning journey</td>
+  </tr>
+  <tr>
+    <td><b>Assistant Team Leader</b></td>
+    <td>Supported coordination and assigned team duties during student activities</td>
+  </tr>
+  <tr>
+    <td><b>Treasurer <sub>(former)</sub></b></td>
+    <td>Held a treasurer role during first year</td>
+  </tr>
+</table>
+
+<br />
+
+<h3 align="center">Education</h3>
+
+<p align="center">
+  <b>Bachelor of Science in Information Technology</b><br />
+  PHINMA Saint Jude College Manila · Second Year
+</p>
+
+<p align="center">
+  <b>TESDA Certification</b><br />
+  Collaborative Robot Programming NC III
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ GROWTH ═══════════════════════════ -->
+
+<h2 align="center" id="growth">Areas I'm Developing</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Full--Stack%20Architecture-0F172A?style=flat-square" alt="Full-stack architecture" />
+  <img src="https://img.shields.io/badge/Database%20Design-0F172A?style=flat-square" alt="Database design" />
+  <img src="https://img.shields.io/badge/Access%20Control-0F172A?style=flat-square" alt="Access control" />
+  <img src="https://img.shields.io/badge/Authentication-0F172A?style=flat-square" alt="Authentication and authorization" />
+  <img src="https://img.shields.io/badge/API%20Integration-0F172A?style=flat-square" alt="API and backend integration" />
+  <img src="https://img.shields.io/badge/Testing%20%26%20Debugging-0F172A?style=flat-square" alt="Software testing and debugging" />
+  <img src="https://img.shields.io/badge/Technical%20Documentation-0F172A?style=flat-square" alt="Project planning and technical documentation" />
+  <img src="https://img.shields.io/badge/UI%2FUX%20%26%20Responsive%20Design-0F172A?style=flat-square" alt="UI/UX and responsive web design" />
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ ACTIVITY ═══════════════════════════ -->
+
+<h2 align="center" id="activity">GitHub Activity</h2>
+
+<p align="center">
+  <img width="480" src="https://github-readme-stats.vercel.app/api?username=chris903224&show_icons=true&hide_border=true&bg_color=0B1120&title_color=F8FAFC&text_color=94A3B8&icon_color=818CF8&rank_icon=github" alt="GitHub statistics" />
+</p>
+
+<p align="center">
+  <img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chris903224&layout=compact&hide_border=true&bg_color=0B1120&title_color=F8FAFC&text_color=94A3B8" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="480" src="https://streak-stats.demolab.com?user=chris903224&hide_border=true&background=0B1120&ring=818CF8&fire=818CF8&currStreakNum=F8FAFC&sideNums=94A3B8&currStreakLabel=94A3B8&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak" />
+</p>
+
+<br />
+
+<!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+
+<h2 align="center" id="contact">Let's Connect</h2>
+
+<p align="center">
+  Open to conversations about projects, learning, and opportunities to grow as a developer.
+</p>
+
+<p align="center">
+  <a href="mailto:christianvillanuevac9@gmail.com"><img src="https://img.shields.io/badge/christianvillanuevac9%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Christian" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chris903224"><img src="https://img.shields.io/badge/GitHub-chris903224-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://chris-portfoliowebapp.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Open-6366F1?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chriss-resume.vercel.app/"><img src="https://img.shields.io/badge/Resume-View-0F172A?style=flat-square&logo=readme&logoColor=white" alt="Resume" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chris903224&style=flat-square&color=6366F1&label=PROFILE%20VIEWS" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,55:111C33,100:1E293B&height=130&section=footer&text=Still%20learning%2C%20building%2C%20and%20improving&fontFamily=Georgia&fontSize=18&fontColor=94A3B8&fontAlignY=62" alt="Still learning, building, and improving — one project at a time" />
+</p>
