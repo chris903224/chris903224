@@ -42,6 +42,10 @@
 
 <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:6366F1,100:0B1120&height=2" alt="" />
+</p>
+
 <h2 align="center" id="about">About</h2>
 
 <p align="center">
@@ -49,7 +53,11 @@
   <b>Software Engineer</b> and <b>Full-Stack Developer</b>.
 </p>
 
-I enjoy turning problems into practical software. My experience so far comes from academic and personal projects: web interfaces, backend features, database integration, authentication, and e-commerce workflows. I care about understanding **how the parts of a system fit together**, not just making the interface look good.
+<p align="center">
+  I enjoy turning problems into practical software. My experience so far comes from academic and personal projects:<br />
+  web interfaces, backend features, database integration, authentication, and e-commerce workflows.<br />
+  I care about understanding <b>how the parts of a system fit together</b>, not just making the interface look good.
+</p>
 
 <table align="center">
   <tr>
@@ -61,7 +69,7 @@ I enjoy turning problems into practical software. My experience so far comes fro
     <td>React · TypeScript · JavaScript · HTML · CSS</td>
   </tr>
   <tr>
-    <td><b>Backend & Data</b></td>
+    <td><b>Backend &amp; Data</b></td>
     <td>Node.js · Spring Boot · Supabase · PostgreSQL</td>
   </tr>
   <tr>
@@ -98,6 +106,10 @@ I enjoy turning problems into practical software. My experience so far comes fro
 <br />
 
 <!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:6366F1,100:0B1120&height=2" alt="" />
+</p>
 
 <h2 align="center" id="projects">Featured Projects</h2>
 
@@ -182,6 +194,10 @@ I enjoy turning problems into practical software. My experience so far comes fro
 
 <!-- ═══════════════════════════ EXPERIENCE ═══════════════════════════ -->
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:6366F1,100:0B1120&height=2" alt="" />
+</p>
+
 <h2 align="center" id="experience">Experience &amp; Involvement</h2>
 
 <table align="center">
@@ -234,6 +250,10 @@ I enjoy turning problems into practical software. My experience so far comes fro
 
 <!-- ═══════════════════════════ ACTIVITY ═══════════════════════════ -->
 
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:6366F1,100:0B1120&height=2" alt="" />
+</p>
+
 <h2 align="center" id="activity">GitHub Activity</h2>
 
 <p align="center">
@@ -251,6 +271,10 @@ I enjoy turning problems into practical software. My experience so far comes fro
 <br />
 
 <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1120,50:6366F1,100:0B1120&height=2" alt="" />
+</p>
 
 <h2 align="center" id="contact">Let's Connect</h2>
 
