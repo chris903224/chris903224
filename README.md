@@ -116,7 +116,7 @@
 <!-- Project 1 (IMAGE 2) -->
 <p align="center">
   <a href="https://github.com/chris903224/Merchandise-System">
-    <img width="720" src="assets/sjc-merchandise.png" alt="SJC Merchandise — application screenshot" />
+    <img width="720" src="sjc-merchandise.png" alt="SJC Merchandise — application screenshot" />
   </a>
 </p>
 
@@ -149,7 +149,7 @@
 <!-- Project 2 (IMAGE 3) -->
 <p align="center">
   <a href="https://github.com/chris903224/CampusCommerce-System">
-    <img width="720" src="assets/portfolio2.png" alt="CampusCommerce — application screenshot" />
+    <img width="720" src="portfolio2.png" alt="CampusCommerce — application screenshot" />
   </a>
 </p>
 
