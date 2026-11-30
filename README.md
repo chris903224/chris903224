@@ -116,7 +116,7 @@
 <!-- Project 1 (IMAGE 2) -->
 <p align="center">
   <a href="https://github.com/chris903224/Merchandise-System">
-    <img width="720" src="sjc-merchandise.png" alt="SJC Merchandise — application screenshot" />
+    <img width="720" src="merchandise.png" alt="SJC Merchandise — application screenshot" />
   </a>
 </p>
 
